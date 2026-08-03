@@ -1,0 +1,68 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinLuck", "WinLuck\WinLuck.csproj", "{8486ED31-83A1-48F0-A02C-D17F490504E5}"
+	ProjectSection(ProjectDependencies) = postProject
+		{5D082F88-4290-4049-9984-FCB126A7BD4E} = {5D082F88-4290-4049-9984-FCB126A7BD4E}
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MatrixClient", "MatrixClient\MatrixClient.csproj", "{3095E97F-0023-47DC-BB5A-91B566A6C8BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LuckCmd", "LuckCmd\LuckCmd.csproj", "{C431478D-3C71-4C42-8852-08419BFB846D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DispLuck", "DispLuck\DispLuck.csproj", "{A7CD8C49-B2B8-4D29-83CC-CD49436544F6}"
+	ProjectSection(ProjectDependencies) = postProject
+		{0CCB7147-6EEC-4CC6-923B-99632A556F17} = {0CCB7147-6EEC-4CC6-923B-99632A556F17}
+		{5D082F88-4290-4049-9984-FCB126A7BD4E} = {5D082F88-4290-4049-9984-FCB126A7BD4E}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Owf.Controls.DigitalDisplayControl", "Owf.Controls.DigitalDisplayControl\Owf.Controls.DigitalDisplayControl.csproj", "{5D082F88-4290-4049-9984-FCB126A7BD4E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WCF_Helloworld_Client", "..\WCF_Example\WCF_Helloworld_Client\WCF_Helloworld_Client\WCF_Helloworld_Client.csproj", "{F30A97BE-A7D5-42BA-9DDE-EDD1527C7B3D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Owf.Controls.A1Panel", "Owf.Controls.A1Panel\Owf.Controls.A1Panel.csproj", "{0CCB7147-6EEC-4CC6-923B-99632A556F17}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8486ED31-83A1-48F0-A02C-D17F490504E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8486ED31-83A1-48F0-A02C-D17F490504E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8486ED31-83A1-48F0-A02C-D17F490504E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8486ED31-83A1-48F0-A02C-D17F490504E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3095E97F-0023-47DC-BB5A-91B566A6C8BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3095E97F-0023-47DC-BB5A-91B566A6C8BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3095E97F-0023-47DC-BB5A-91B566A6C8BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3095E97F-0023-47DC-BB5A-91B566A6C8BD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C431478D-3C71-4C42-8852-08419BFB846D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C431478D-3C71-4C42-8852-08419BFB846D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C431478D-3C71-4C42-8852-08419BFB846D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C431478D-3C71-4C42-8852-08419BFB846D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7CD8C49-B2B8-4D29-83CC-CD49436544F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7CD8C49-B2B8-4D29-83CC-CD49436544F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7CD8C49-B2B8-4D29-83CC-CD49436544F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7CD8C49-B2B8-4D29-83CC-CD49436544F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D082F88-4290-4049-9984-FCB126A7BD4E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D082F88-4290-4049-9984-FCB126A7BD4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D082F88-4290-4049-9984-FCB126A7BD4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D082F88-4290-4049-9984-FCB126A7BD4E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F30A97BE-A7D5-42BA-9DDE-EDD1527C7B3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F30A97BE-A7D5-42BA-9DDE-EDD1527C7B3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F30A97BE-A7D5-42BA-9DDE-EDD1527C7B3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F30A97BE-A7D5-42BA-9DDE-EDD1527C7B3D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0CCB7147-6EEC-4CC6-923B-99632A556F17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CCB7147-6EEC-4CC6-923B-99632A556F17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CCB7147-6EEC-4CC6-923B-99632A556F17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CCB7147-6EEC-4CC6-923B-99632A556F17}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CB988483-7AC6-4045-8222-6C5B82638D2E}
+	EndGlobalSection
+EndGlobal
